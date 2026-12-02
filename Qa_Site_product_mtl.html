@@ -1,0 +1,76 @@
+
+<html>
+<head>..Votre Site. Project 44 - GithubFrance 699 </head>
+
+	
+</head>
+<body>
+	
+
+<script id="DI-Journey-lQQAAGhTeHY4eSwAAAB4eDVBNTC7AgAA" type="text/javascript" src="https://t.mydialoginsight.com/js/Journey/1/lQQAAGhTeHY4eSwAAAB4eDVBNTC7AgAA/DI.Journey-min.js"></script>
+</script>
+function OFSYS_Tracking_onload()
+            {
+                DI.Journey.Set("OFSYSDebug", "1");
+                //DI.Journey.Set("OFSYSDebugProcess", "1");
+                console.log('tracking onload');
+                DI.Journey.Track();
+                OFSYS_Tracker2.Set("idContact", "600");
+               OFSYS_Tracker2.Set("clKey", "F4DxIi");
+
+
+		        
+            DI.Journey.ECommerce.ProductView({
+               idProduct :'Product_586_Anonyme',
+               Product : {//Not required
+               idProduct : '6',
+               idCategory : '5',
+               ProductName : 'product 6',
+               },
+               Category: {//Not required
+               idCategory : '5',
+               CategoryName : 'catégo 5'
+               }}); 
+          DI.Journey.Track();   
+          
+          //DI.Journey.Track('Test');   
+
+          DI.Journey.ECommerce.AddTransaction({
+          idTransaction: '97',
+
+          idCart: '1234', //Not required
+
+          affiliation: 'MyStore_Inconnu', //Not required
+          revenue: '90',
+          tax: '9',
+          shipping: '10'
+          });
+
+
+          DI.Journey.ECommerce.AddItem({
+          idTransaction: '97',
+          productName: 'product 6',
+          idProduct: '6',
+          category: 'Other',//Not required
+          idCategory: '5',//Not required
+          Price_unit: '190',
+          Price_total: '1109',
+          quantity: '4'
+          });
+
+
+ DI.Journey.ECommerce.SubmitTransaction(); 
+
+
+            }
+
+</script>
+    </br>
+     
+
+     </br>
+     
+</body>
+  
+</html>
+
