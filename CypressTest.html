@@ -1,0 +1,73 @@
+
+<html>
+<head>..Votre Site. Project 44 - GithubFrance 699 </head>
+<body>
+
+<h1>Test pour l'interception For debug History Site </h1>
+
+<script id="DI-Journey-lQQAAGhTeHY4eSwAAAB4eDVBNTC7AgAA" type="text/javascript" src="https://t.mydialoginsight.com/js/Journey/1/lQQAAGhTeHY4eSwAAAB4eDVBNTC7AgAA/DI.Journey-min.js"></script>
+
+function OFSYS_Tracking_onload()
+            {
+                DI.Journey.Set("OFSYSDebug", "1");
+                //DI.Journey.Set("OFSYSDebugProcess", "1");
+                console.log('tracking onload');
+                DI.Journey.Track();
+                OFSYS_Tracker2.Set("idContact", "273");
+               OFSYS_Tracker2.Set("clKey", "iCMKSN");
+
+
+		        
+            DI.Journey.ECommerce.ProductView({
+               idProduct :'101',
+               Product : {//Not required
+               idProduct : '101',
+               idCategory : '01',
+               ProductName : 'Cypress Test #1',
+               },
+               Category: {//Not required
+               idCategory : '01',
+               CategoryName : 'catégorie 1'
+               }}); 
+          DI.Journey.Track();   
+          
+          //DI.Journey.Track('Test');   
+
+          DI.Journey.ECommerce.AddTransaction({
+          idTransaction: '20',
+
+          idCart: '1234', //Not required
+
+          affiliation: 'MyStore_Inconnu', //Not required
+          revenue: '90',
+          tax: '9',
+          shipping: '10'
+          });
+
+
+          DI.Journey.ECommerce.AddItem({
+          idTransaction: '97',
+          productName: 'Cypress Test #1',
+          idProduct: '101',
+          category: 'Other',//Not required
+          idCategory: '5',//Not required
+          Price_unit: '90',
+          Price_total: '360',
+          quantity: '4'
+          });
+
+
+ DI.Journey.ECommerce.SubmitTransaction(); 
+
+
+            }
+
+</script>
+    </br>
+     
+
+     </br>
+     
+</body>
+  
+</html>
